@@ -140,7 +140,7 @@ Cook's distance, leverage, and residual-based diagnostics were evaluated to iden
 
 Sensitivity analyses examined whether estimated relationships were disproportionately driven by influential counties or extreme childhood poverty observations.
 
-![Cook's Distance and Influence Diagnostics](outputs/diagnostics_and_robustness/figures/05_cooks_distance_diagnostics.png)
+![Cook's Distance and Influence Diagnostics](outputs/diagnostic_and_robustness/figures/05_cooks_distance_diagnostics.png)
 
 *Influence diagnostics were used to evaluate model sensitivity rather than automatically exclude unusual observations.*
 
@@ -150,7 +150,7 @@ Alternative geographic specifications were evaluated using state fixed effects a
 
 These analyses assess the sensitivity of estimated relationships to geographic heterogeneity and potential within-state error dependence.
 
-![Geographic Robustness and Coefficient Comparison](outputs/diagnostics_and_robustness/figures/final_geographic_coefficient_comparison.png)
+![Geographic Robustness and Coefficient Comparison](outputs/diagnostic_and_robustness/figures/final_geographic_coefficient_comparison.png)
 
 Educational attainment, household income, and violent crime retain statistically significant conditional associations near the mean childhood poverty rate under state-clustered inference.
 
@@ -401,6 +401,20 @@ The findings identify persistent county-level associations between childhood pov
 Educational attainment and household income demonstrate the most consistent conditional relationships, while overdose mortality remains inconclusive following robustness testing.
 
 This project demonstrates an integrated analytical approach encompassing data acquisition, data engineering, exploratory analysis, econometric modeling, statistical validation, and research communication.
+
+
+## A Note from the Author
+
+Thank you for making it this far and for taking an interest in my work.
+
+I have always been interested in understanding the underlying factors that shape people's opportunities, decisions, and socioeconomic circumstances. What particularly drew me to this research was the question of how circumstances beyond an individual's control during childhood may influence their opportunities in adulthood.
+
+My grandfather always used to tell me, *"You beat the statistics."* Well, I wanted to know what those statistics actually looked like.
+
+What began as a graduate econometrics research paper evolved into an independent project driven by my desire to explore this question more comprehensively, challenge my original findings, and strengthen my analytical capabilities.
+
+Beyond the technical application of econometrics and data analytics, this project reflects my interest in using data to better understand complex societal challenges, question assumptions, and uncover relationships that may otherwise go unnoticed.
+
 
 ## Author
 
