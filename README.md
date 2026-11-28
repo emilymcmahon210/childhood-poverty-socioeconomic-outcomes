@@ -411,7 +411,7 @@ In November 2026, I independently revisited the research, rebuilding the analyti
 
 The original paper is included to document the evolution of the research and my development as an analyst.
 
-[View Original Econometrics Research Paper — December 2025](reports/original_econometrics_paper_2025)
+[View Original Econometrics Research Paper — December 2025 (PDF)](Reports/original_econometrics_paper_2025.pdf)
 
 *The original paper reflects the initial research methodology and findings. The expanded 2026 analysis represents the current research findings.*
 
