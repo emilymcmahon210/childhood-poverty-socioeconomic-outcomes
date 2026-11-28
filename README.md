@@ -403,6 +403,20 @@ Educational attainment and household income demonstrate the most consistent cond
 This project demonstrates an integrated analytical approach encompassing data acquisition, data engineering, exploratory analysis, econometric modeling, statistical validation, and research communication.
 
 
+## Research Evolution
+
+This project originated as a graduate econometrics research paper completed in December 2025. The original study examined a sample of 100 U.S. counties using Excel and EViews.
+
+In November 2026, I independently revisited the research, rebuilding the analytical framework in Python, expanding geographic coverage, and incorporating more advanced econometric methods, statistical diagnostics, and robustness testing.
+
+The original paper is included to document the evolution of the research and my development as an analyst.
+
+[View Original Econometrics Research Paper — December 2025 (PDF)](reports/original_econometrics_paper_2025.pdf)
+
+*The original paper reflects the initial research methodology and findings. The expanded 2026 analysis represents the current research findings.*
+
+
+
 ## A Note from the Author
 
 Thank you for making it this far and for taking an interest in my work.
