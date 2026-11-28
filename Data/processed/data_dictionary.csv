@@ -1,0 +1,15 @@
+variable,description,unit,source,model_role
+fips,Five-digit geographic identifier,String,CHR / ACS,Identifier
+state,State abbreviation,String,CHR,Identifier
+county,County or county-equivalent name,String,CHR,Identifier
+child_poverty,Children living in poverty,Percent,CHR,Independent
+bachelor_degree,Adults aged 25+ with a bachelor degree or higher,Percent,ACS,Dependent
+median_income,Median household income,USD,CHR,Original outcome
+ln_median_income,Natural log of median household income,Log USD,Derived,Dependent
+violent_crime,Violent crime rate,"Per 100,000",CHR,Dependent
+overdose_deaths,Drug overdose mortality rate,"Per 100,000",CHR,Dependent
+hs_completion,Adult high school completion,Percent,CHR,Control
+hs_graduation,High school graduation rate,Percent,CHR,Alternative control
+single_parent,Children in single-parent households,Percent,CHR,Control
+pct_black,Non-Hispanic Black population share,Percent,CHR,Control
+pct_hispanic,Hispanic population share,Percent,CHR,Control
