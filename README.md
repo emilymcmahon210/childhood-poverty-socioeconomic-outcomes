@@ -411,7 +411,7 @@ In November 2026, I independently revisited the research, rebuilding the analyti
 
 The original paper is included to document the evolution of the research and my development as an analyst.
 
-[View Original Econometrics Research Paper — December 2025 (PDF)](reports/original_econometrics_paper_2025.pdf)
+[View Original Econometrics Research Paper — December 2025](reports/original_econometrics_paper_2025)
 
 *The original paper reflects the initial research methodology and findings. The expanded 2026 analysis represents the current research findings.*
 
@@ -429,8 +429,6 @@ What began as a graduate econometrics research paper evolved into an independent
 
 Beyond the technical application of econometrics and data analytics, this project reflects my interest in using data to better understand complex societal challenges, question assumptions, and uncover relationships that may otherwise go unnoticed.
 
-
-## Author
 
 **Emily McMahon, MBA**
 
