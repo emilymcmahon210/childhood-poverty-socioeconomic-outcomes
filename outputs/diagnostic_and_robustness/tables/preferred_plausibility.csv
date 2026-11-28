@@ -1,0 +1,5 @@
+dependent_variable,specification,observations,minimum_fitted_value,maximum_fitted_value,invalid_fitted_values,invalid_fitted_pct
+overdose_deaths,regional_linear,1789,10.824940783668266,44.4005006995126,0,0.0
+bachelor_degree,regional_quadratic,3132,-24.44900657614054,47.10642158891478,4,0.1277139208173691
+ln_median_income,regional_quadratic,3132,29768.286923275962,100600.2958657813,0,0.0
+violent_crime,regional_quadratic,2944,-255.0693474570627,714.8318703813261,1,0.033967391304347824

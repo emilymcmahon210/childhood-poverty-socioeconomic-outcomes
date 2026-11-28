@@ -1,0 +1,13 @@
+dependent_variable,scenario,observations,excluded_observations,r_squared,adjusted_r_squared,parameters
+bachelor_degree,original_matched_sample,2476,656,0.6140785664144954,0.612670094029147,10
+bachelor_degree,alternative_hs_graduation,2476,656,0.49874502890164163,0.4969156311969031,10
+bachelor_degree,exclude_education_control,3132,0,0.446260863015315,0.44484238299742274,9
+ln_median_income,original_matched_sample,2476,656,0.8021283167135521,0.8014061572854994,10
+ln_median_income,alternative_hs_graduation,2476,656,0.7965009936808116,0.7957582965774569,10
+ln_median_income,exclude_education_control,3132,0,0.7664953832668313,0.7658972286290262,9
+violent_crime,original_matched_sample,2351,593,0.333565254067159,0.3310031384270925,10
+violent_crime,alternative_hs_graduation,2351,593,0.32585744547669326,0.32326569708254127,10
+violent_crime,exclude_education_control,2944,0,0.30390083798424805,0.30200346377773146,9
+overdose_deaths,original_matched_sample,1698,91,0.1256755875044252,0.12153432326525138,9
+overdose_deaths,alternative_hs_graduation,1698,91,0.12407033998620776,0.1199214724432176,9
+overdose_deaths,exclude_education_control,1789,0,0.12761599703125348,0.12418719971470027,8

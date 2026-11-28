@@ -1,0 +1,113 @@
+dependent_variable,specification,variable,vif,tolerance,assessment
+bachelor_degree,adjusted,child_poverty,2.6403296109943195,0.3787405920215434,Limited
+bachelor_degree,adjusted,hs_completion,2.2671058031417157,0.4410910150793216,Limited
+bachelor_degree,adjusted,single_parent,2.649188739864279,0.3774740489238344,Limited
+bachelor_degree,adjusted,pct_black,2.096673215552719,0.4769460460419832,Limited
+bachelor_degree,adjusted,pct_hispanic,1.429425447677175,0.6995817806553017,Limited
+ln_median_income,adjusted,child_poverty,2.6403296109943195,0.3787405920215434,Limited
+ln_median_income,adjusted,hs_completion,2.2671058031417157,0.4410910150793216,Limited
+ln_median_income,adjusted,single_parent,2.649188739864279,0.3774740489238344,Limited
+ln_median_income,adjusted,pct_black,2.096673215552719,0.4769460460419832,Limited
+ln_median_income,adjusted,pct_hispanic,1.429425447677175,0.6995817806553017,Limited
+violent_crime,adjusted,child_poverty,2.6207730725671996,0.3815668019743662,Limited
+violent_crime,adjusted,hs_completion,2.294467636461661,0.43583094575355075,Limited
+violent_crime,adjusted,single_parent,2.5962743900972844,0.38516730119674647,Limited
+violent_crime,adjusted,pct_black,2.0256432993700653,0.4936703319439213,Limited
+violent_crime,adjusted,pct_hispanic,1.4566787017460658,0.6864931839817097,Limited
+overdose_deaths,adjusted,child_poverty,3.5899255833699115,0.27855730621058905,Limited
+overdose_deaths,adjusted,hs_completion,2.419875146538835,0.41324446074431037,Limited
+overdose_deaths,adjusted,single_parent,3.304445643584156,0.3026226205117277,Limited
+overdose_deaths,adjusted,pct_black,2.031518751956171,0.49224256435589847,Limited
+overdose_deaths,adjusted,pct_hispanic,1.2155864037497779,0.8226482271562531,Limited
+bachelor_degree,quadratic,poverty_centered,2.9399206267842577,0.34014523755827364,Limited
+bachelor_degree,quadratic,poverty_centered_sq,1.3927423746588834,0.7180078801328382,Limited
+bachelor_degree,quadratic,hs_completion,2.28698085329985,0.4372577053092137,Limited
+bachelor_degree,quadratic,single_parent,2.6512702055860746,0.377177700670817,Limited
+bachelor_degree,quadratic,pct_black,2.1788269047584237,0.4589625719308228,Limited
+bachelor_degree,quadratic,pct_hispanic,1.4311195647098929,0.6987536364249994,Limited
+ln_median_income,quadratic,poverty_centered,2.9399206267842577,0.34014523755827364,Limited
+ln_median_income,quadratic,poverty_centered_sq,1.3927423746588834,0.7180078801328382,Limited
+ln_median_income,quadratic,hs_completion,2.28698085329985,0.4372577053092137,Limited
+ln_median_income,quadratic,single_parent,2.6512702055860746,0.377177700670817,Limited
+ln_median_income,quadratic,pct_black,2.1788269047584237,0.4589625719308228,Limited
+ln_median_income,quadratic,pct_hispanic,1.4311195647098929,0.6987536364249994,Limited
+violent_crime,quadratic,poverty_centered,2.8831058939673,0.34684816887663783,Limited
+violent_crime,quadratic,poverty_centered_sq,1.3112061718049903,0.7626565688166432,Limited
+violent_crime,quadratic,hs_completion,2.3158955328895154,0.431798406188172,Limited
+violent_crime,quadratic,single_parent,2.5993094732446003,0.38471756068035456,Limited
+violent_crime,quadratic,pct_black,2.091149035858303,0.4782059924244253,Limited
+violent_crime,quadratic,pct_hispanic,1.4593771765796781,0.6852238174257912,Limited
+overdose_deaths,quadratic,poverty_centered,3.687637534354863,0.27117632649190015,Limited
+overdose_deaths,quadratic,poverty_centered_sq,1.0884737927883208,0.9187175719116955,Limited
+overdose_deaths,quadratic,hs_completion,2.424076568837517,0.4125282232646459,Limited
+overdose_deaths,quadratic,single_parent,3.3552024454338683,0.29804460871233296,Limited
+overdose_deaths,quadratic,pct_black,2.104586441415851,0.4751527332501746,Limited
+overdose_deaths,quadratic,pct_hispanic,1.2156290858574486,0.822619343049567,Limited
+bachelor_degree,regional_linear,"C(region, Treatment(reference='Northeast'))[T.Midwest]",4.049752866193298,0.2469286480041395,Limited
+bachelor_degree,regional_linear,"C(region, Treatment(reference='Northeast'))[T.South]",4.840630168007584,0.20658467292319557,Limited
+bachelor_degree,regional_linear,"C(region, Treatment(reference='Northeast'))[T.West]",2.8174639429350794,0.35492912074617533,Limited
+bachelor_degree,regional_linear,child_poverty,2.69118662741101,0.37158329705362186,Limited
+bachelor_degree,regional_linear,hs_completion,2.5469034904073036,0.39263364464590644,Limited
+bachelor_degree,regional_linear,single_parent,2.6599918975987515,0.37594099474615983,Limited
+bachelor_degree,regional_linear,pct_black,2.312267380402706,0.4324759361635069,Limited
+bachelor_degree,regional_linear,pct_hispanic,1.5913121562032422,0.62841221698823,Limited
+ln_median_income,regional_linear,"C(region, Treatment(reference='Northeast'))[T.Midwest]",4.049752866193298,0.2469286480041395,Limited
+ln_median_income,regional_linear,"C(region, Treatment(reference='Northeast'))[T.South]",4.840630168007584,0.20658467292319557,Limited
+ln_median_income,regional_linear,"C(region, Treatment(reference='Northeast'))[T.West]",2.8174639429350794,0.35492912074617533,Limited
+ln_median_income,regional_linear,child_poverty,2.69118662741101,0.37158329705362186,Limited
+ln_median_income,regional_linear,hs_completion,2.5469034904073036,0.39263364464590644,Limited
+ln_median_income,regional_linear,single_parent,2.6599918975987515,0.37594099474615983,Limited
+ln_median_income,regional_linear,pct_black,2.312267380402706,0.4324759361635069,Limited
+ln_median_income,regional_linear,pct_hispanic,1.5913121562032422,0.62841221698823,Limited
+violent_crime,regional_linear,"C(region, Treatment(reference='Northeast'))[T.Midwest]",3.8289401042054765,0.2611688803650024,Limited
+violent_crime,regional_linear,"C(region, Treatment(reference='Northeast'))[T.South]",4.6094119123918675,0.21694741520314476,Limited
+violent_crime,regional_linear,"C(region, Treatment(reference='Northeast'))[T.West]",2.7107577600692516,0.368900539447115,Limited
+violent_crime,regional_linear,child_poverty,2.669971438860001,0.3745358416369317,Limited
+violent_crime,regional_linear,hs_completion,2.5690029652254625,0.3892560707543743,Limited
+violent_crime,regional_linear,single_parent,2.607163176003634,0.383558654557572,Limited
+violent_crime,regional_linear,pct_black,2.2291285383783417,0.4486058039198966,Limited
+violent_crime,regional_linear,pct_hispanic,1.6258008093327834,0.615081499689001,Limited
+overdose_deaths,regional_linear,"C(region, Treatment(reference='Northeast'))[T.Midwest]",2.477544031608203,0.4036255207746553,Limited
+overdose_deaths,regional_linear,"C(region, Treatment(reference='Northeast'))[T.South]",3.2549567038749703,0.30722374857076196,Limited
+overdose_deaths,regional_linear,"C(region, Treatment(reference='Northeast'))[T.West]",2.1559000279926086,0.46384340044334765,Limited
+overdose_deaths,regional_linear,child_poverty,3.629373353238432,0.2755296583383233,Limited
+overdose_deaths,regional_linear,hs_completion,2.644567415283235,0.3781336766916564,Limited
+overdose_deaths,regional_linear,single_parent,3.3313820586127525,0.3001757175868378,Limited
+overdose_deaths,regional_linear,pct_black,2.305040414087747,0.4338318729200088,Limited
+overdose_deaths,regional_linear,pct_hispanic,1.5316386682781855,0.6528955038228207,Limited
+bachelor_degree,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.Midwest]",4.051963977223228,0.24679390182666192,Limited
+bachelor_degree,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.South]",4.879973657542629,0.20491913894952507,Limited
+bachelor_degree,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.West]",2.8177635453327805,0.3548913824427731,Limited
+bachelor_degree,regional_quadratic,poverty_centered,3.011936036719302,0.3320123627489886,Limited
+bachelor_degree,regional_quadratic,poverty_centered_sq,1.4419394356295865,0.6935104036206453,Limited
+bachelor_degree,regional_quadratic,hs_completion,2.5500831710621292,0.3921440725337175,Limited
+bachelor_degree,regional_quadratic,single_parent,2.6624935224805477,0.37558776821674167,Limited
+bachelor_degree,regional_quadratic,pct_black,2.455726369829301,0.4072114924064242,Limited
+bachelor_degree,regional_quadratic,pct_hispanic,1.5927829373231281,0.6278319390340944,Limited
+ln_median_income,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.Midwest]",4.051963977223228,0.24679390182666192,Limited
+ln_median_income,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.South]",4.879973657542629,0.20491913894952507,Limited
+ln_median_income,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.West]",2.8177635453327805,0.3548913824427731,Limited
+ln_median_income,regional_quadratic,poverty_centered,3.011936036719302,0.3320123627489886,Limited
+ln_median_income,regional_quadratic,poverty_centered_sq,1.4419394356295865,0.6935104036206453,Limited
+ln_median_income,regional_quadratic,hs_completion,2.5500831710621292,0.3921440725337175,Limited
+ln_median_income,regional_quadratic,single_parent,2.6624935224805477,0.37558776821674167,Limited
+ln_median_income,regional_quadratic,pct_black,2.455726369829301,0.4072114924064242,Limited
+ln_median_income,regional_quadratic,pct_hispanic,1.5927829373231281,0.6278319390340944,Limited
+violent_crime,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.Midwest]",3.8314651027717392,0.2609967657741643,Limited
+violent_crime,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.South]",4.636169990156727,0.21569528341780986,Limited
+violent_crime,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.West]",2.7109526852968755,0.36887401444650825,Limited
+violent_crime,regional_quadratic,poverty_centered,2.9519929466167056,0.3387541969387512,Limited
+violent_crime,regional_quadratic,poverty_centered_sq,1.3460576490247462,0.7429102317605237,Limited
+violent_crime,regional_quadratic,hs_completion,2.574710041397802,0.3883932496946736,Limited
+violent_crime,regional_quadratic,single_parent,2.610727663267759,0.383034972996124,Limited
+violent_crime,regional_quadratic,pct_black,2.3396172303299396,0.4274203433947942,Limited
+violent_crime,regional_quadratic,pct_hispanic,1.6284060386283001,0.6140974525262491,Limited
+overdose_deaths,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.Midwest]",2.478889652683165,0.4034064198531766,Limited
+overdose_deaths,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.South]",3.2621146749449825,0.3065496157080577,Limited
+overdose_deaths,regional_quadratic,"C(region, Treatment(reference='Northeast'))[T.West]",2.163384775561262,0.4622386231504116,Limited
+overdose_deaths,regional_quadratic,poverty_centered,3.7311407432092216,0.26801454804942093,Limited
+overdose_deaths,regional_quadratic,poverty_centered_sq,1.105710844959236,0.9043955791505931,Limited
+overdose_deaths,regional_quadratic,hs_completion,2.644662161778686,0.37812012984200716,Limited
+overdose_deaths,regional_quadratic,single_parent,3.3903950163243315,0.29495088188400587,Limited
+overdose_deaths,regional_quadratic,pct_black,2.4171409428428148,0.4137119115709875,Limited
+overdose_deaths,regional_quadratic,pct_hispanic,1.5331961678477082,0.6522322589703535,Limited

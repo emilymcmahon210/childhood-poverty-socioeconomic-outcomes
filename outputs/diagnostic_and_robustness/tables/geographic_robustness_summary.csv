@@ -1,0 +1,13 @@
+dependent_variable,scenario,observations,state_groups,parameters,covariance_type,r_squared,adjusted_r_squared
+bachelor_degree,regional_state_clustered,3132,50,10,cluster,0.5668366855897651,0.5655879764835217
+bachelor_degree,state_fixed_effects_hc3,3132,50,56,HC3,0.6145986190194931,0.6077075019993605
+bachelor_degree,state_fixed_effects_clustered,3132,50,56,cluster,0.6145986190194931,0.6077075019993605
+ln_median_income,regional_state_clustered,3132,50,10,cluster,0.7750359833782479,0.774387464432189
+ln_median_income,state_fixed_effects_hc3,3132,50,56,HC3,0.819079598284294,0.8158446756268285
+ln_median_income,state_fixed_effects_clustered,3132,50,56,cluster,0.819079598284294,0.8158446756268285
+violent_crime,regional_state_clustered,2944,50,10,cluster,0.30669621608339404,0.3045695173597235
+violent_crime,state_fixed_effects_hc3,2944,50,56,HC3,0.4407575564265339,0.43010716362994783
+violent_crime,state_fixed_effects_clustered,2944,50,56,cluster,0.4407575564265339,0.43010716362994783
+overdose_deaths,regional_state_clustered,1789,50,9,cluster,0.13028585520985625,0.12637702759282188
+overdose_deaths,state_fixed_effects_hc3,1789,50,55,HC3,0.41502448070437925,0.3968072499996713
+overdose_deaths,state_fixed_effects_clustered,1789,50,55,cluster,0.41502448070437925,0.3968072499996713

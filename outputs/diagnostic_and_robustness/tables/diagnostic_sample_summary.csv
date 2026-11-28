@@ -1,0 +1,5 @@
+outcome,observations,excluded_counties,retention_pct,preferred_specification
+Bachelor's Degree Attainment,3132,1,99.9680817108203,regional_quadratic
+Log Median Household Income,3132,1,99.9680817108203,regional_quadratic
+Violent Crime Rate,2944,189,93.9674433450367,regional_quadratic
+Drug Overdose Mortality,1789,1344,57.10181934248324,regional_linear

@@ -1,0 +1,5 @@
+dependent_variable,comparisons,maximum_absolute_change_pct,sign_changes,significance_changes
+bachelor_degree,4,9.584747986285047,0,0
+ln_median_income,4,1.4058016483815328,0,0
+overdose_deaths,2,68.97335616681744,0,0
+violent_crime,4,15.27798613726774,0,0

@@ -1,0 +1,6 @@
+fips,state,county,child_poverty,observed_value,fitted_value,dependent_variable
+18087,IN,Lagrange County,12.5,11.2,-3.413897133537708,bachelor_degree
+39075,OH,Holmes County,12.1,11.1,-8.28819686086308,bachelor_degree
+48261,TX,Kenedy County,13.8,8.0,-24.44900657614054,bachelor_degree
+48377,TX,Presidio County,32.4,21.2,-4.597861904267612,bachelor_degree
+48243,TX,Jeff Davis County,59.7,206.46937371,-255.0693474570627,violent_crime

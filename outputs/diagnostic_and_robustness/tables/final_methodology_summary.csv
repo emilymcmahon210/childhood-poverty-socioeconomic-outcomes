@@ -1,0 +1,19 @@
+methodological_component,methodological_decision
+Research design,Cross-sectional observational analysis
+Unit of analysis,County or county equivalent
+Integrated dataset,3133 observations and 14 variables
+Geographic coverage,49 states and District of Columbia
+Primary explanatory variable,County childhood poverty percentage
+Poverty centering reference,18.7129948914
+Primary estimator,Ordinary least squares
+Primary covariance estimator,HC3 heteroskedasticity-consistent
+Geographic robustness,State fixed effects
+Alternative covariance estimator,State-clustered standard errors
+Missing data treatment,Outcome-specific complete-case analysis
+Common analytical sample,1737 counties
+Influence sensitivity,Exclude highest 1% by Cooks distance
+Poverty distribution sensitivity,Restrict to central 98% of poverty distribution
+Multiple testing correction,Holm correction for designated test families
+Significance threshold,0.05
+County weighting,Equal county weights
+Interpretation,Conditional associations; noncausal

@@ -1,0 +1,17 @@
+dependent_variable,specification,raw_condition_number,standardized_condition_number,potential_concern
+bachelor_degree,adjusted,2292.160868438732,3.6265843910438655,False
+ln_median_income,adjusted,2292.160868438732,3.6265843910438655,False
+violent_crime,adjusted,2317.5253426142745,3.6162778866910155,False
+overdose_deaths,adjusted,2784.3252053583387,4.1521938117449055,False
+bachelor_degree,quadratic,3225.8678614129885,3.966955811824732,False
+ln_median_income,quadratic,3225.8678614129885,3.966955811824732,False
+violent_crime,quadratic,3089.4283458931072,3.9109189433725744,False
+overdose_deaths,quadratic,3130.8937293608874,4.276146557468385,False
+bachelor_degree,regional_linear,2452.0895001327904,5.819840208174473,False
+ln_median_income,regional_linear,2452.0895001327904,5.819840208174473,False
+violent_crime,regional_linear,2471.8199360656517,5.606733109617024,False
+overdose_deaths,regional_linear,2938.469675364022,4.659199091246596,False
+bachelor_degree,regional_quadratic,3489.5324488410142,6.001535913404582,False
+ln_median_income,regional_quadratic,3489.5324488410142,6.001535913404582,False
+violent_crime,regional_quadratic,3333.248973050793,5.753392426947842,False
+overdose_deaths,regional_quadratic,3353.361471998551,4.768250273321988,False

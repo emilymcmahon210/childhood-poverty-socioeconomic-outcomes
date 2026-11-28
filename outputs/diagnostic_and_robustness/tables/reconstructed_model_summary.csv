@@ -1,0 +1,21 @@
+dependent_variable,specification,observations,parameters,r_squared,adjusted_r_squared,covariance_type,formula
+bachelor_degree,unadjusted,3132,2,0.30099837964739484,0.3007750564460042,HC3,bachelor_degree ~ child_poverty
+ln_median_income,unadjusted,3132,2,0.6815745345421645,0.6814728011666189,HC3,ln_median_income ~ child_poverty
+violent_crime,unadjusted,2944,2,0.0953741686371471,0.09506668195075585,HC3,violent_crime ~ child_poverty
+overdose_deaths,unadjusted,1789,2,0.052546973393304386,0.05201678143661348,HC3,overdose_deaths ~ child_poverty
+bachelor_degree,adjusted,3132,6,0.4865070735503997,0.48568574769235495,HC3,bachelor_degree ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic
+ln_median_income,adjusted,3132,6,0.7356846965670587,0.7352619273677098,HC3,ln_median_income ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic
+violent_crime,adjusted,2944,6,0.27747437485270976,0.27624475329868103,HC3,violent_crime ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic
+overdose_deaths,adjusted,1789,6,0.11800808589272915,0.11553474906124506,HC3,overdose_deaths ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic
+bachelor_degree,quadratic,3132,7,0.5187133418283568,0.5177892714446672,HC3,bachelor_degree ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic
+ln_median_income,quadratic,3132,7,0.7594949460066932,0.759033176303026,HC3,ln_median_income ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic
+violent_crime,quadratic,2944,7,0.2989558071796117,0.29752364335362513,HC3,violent_crime ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic
+overdose_deaths,quadratic,1789,7,0.1207082144296906,0.11774763602709692,HC3,overdose_deaths ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic
+bachelor_degree,regional_linear,3132,9,0.5255073909373047,0.5242919119515532,HC3,"bachelor_degree ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"
+ln_median_income,regional_linear,3132,9,0.7467211678600925,0.7460723588120235,HC3,"ln_median_income ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"
+violent_crime,regional_linear,2944,9,0.28304678769291536,0.28109257110059616,HC3,"violent_crime ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"
+overdose_deaths,regional_linear,1789,9,0.13028585520985625,0.12637702759282188,HC3,"overdose_deaths ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"
+bachelor_degree,regional_quadratic,3132,10,0.5668366855897651,0.5655879764835217,HC3,"bachelor_degree ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"
+ln_median_income,regional_quadratic,3132,10,0.7750359833782479,0.774387464432189,HC3,"ln_median_income ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"
+violent_crime,regional_quadratic,2944,10,0.30669621608339404,0.3045695173597235,HC3,"violent_crime ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"
+overdose_deaths,regional_quadratic,1789,10,0.1324695655285557,0.12808071004219101,HC3,"overdose_deaths ~ poverty_centered + poverty_centered_sq + hs_completion + single_parent + pct_black + pct_hispanic + C(region, Treatment(reference='Northeast'))"

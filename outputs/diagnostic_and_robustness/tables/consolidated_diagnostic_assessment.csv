@@ -1,0 +1,12 @@
+diagnostic,education,income,violent_crime,overdose_mortality
+Model reproducibility,Passed,Passed,Passed,Passed
+Multicollinearity,Limited concern,Limited concern,Limited concern,Limited concern
+Residual normality,Rejected,Rejected,Rejected,Rejected
+Homoskedasticity,Rejected,Rejected,Rejected,Rejected
+Functional form,Rejected,Rejected,Not rejected after Holm correction,Not rejected
+Fitted value feasibility,4 invalid fitted values,No invalid fitted values,1 invalid fitted value,No invalid fitted values
+Influence sensitivity,Direction and significance stable,Direction and significance stable,Direction and significance stable,Magnitude sensitive
+Common sample robustness,Direction and significance stable,Direction and significance stable,Direction and significance stable,Not significant
+Alternative control robustness,Magnitude sensitive,Direction and significance stable,Magnitude sensitive,Significance sensitive
+Geographic robustness,Direction and significance stable,Direction and significance stable,Magnitude sensitive,Significance sensitive
+State-clustered inference,Significant,Significant,Significant,Not significant

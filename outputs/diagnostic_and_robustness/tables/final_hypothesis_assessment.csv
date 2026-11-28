@@ -1,0 +1,5 @@
+dependent_variable,hypothesized_direction,estimated_direction_at_reference,primary_model_significant,state_clustered_significant,direction_stable,significance_stable,final_assessment,principal_limitation
+bachelor_degree,Negative,Negative,True,True,True,True,Supported with qualifications,Educational control sensitivity and functional form
+ln_median_income,Negative,Negative,True,True,True,True,Supported with qualifications,Remaining functional form concerns
+violent_crime,Positive,Positive,True,True,True,True,Supported with qualifications,Magnitude sensitivity and nonlinear relationship
+overdose_deaths,Positive,Positive,False,False,True,False,Inconclusive,Missingness and inferential instability

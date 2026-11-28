@@ -1,0 +1,5 @@
+dependent_variable,specification,reset_f_statistic,reset_p_value,numerator_df,denominator_df,holm_p_value,specification_rejected
+overdose_deaths,regional_linear,0.051329396249925247,0.9499671114913775,2.0,1778.0,1.0,False
+bachelor_degree,regional_quadratic,162.47775699706557,7.494151640536366e-68,2.0,3120.0,1.1241227460804549e-66,True
+ln_median_income,regional_quadratic,76.52782920781078,3.579953549289799e-33,2.0,3120.0,4.295944259147759e-32,True
+violent_crime,regional_quadratic,4.483260648940605,0.011374067085045294,2.0,2932.0,0.06824440251027176,False

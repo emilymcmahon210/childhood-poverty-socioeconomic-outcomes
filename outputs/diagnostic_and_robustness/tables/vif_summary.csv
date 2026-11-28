@@ -1,0 +1,5 @@
+specification,variables_evaluated,mean_vif,max_vif,elevated_count,substantial_count
+adjusted,20,2.286031713195077,3.5899255833699115,0,0
+quadratic,24,2.1790570921927928,3.687637534354863,0,0
+regional_linear,32,2.849987388617528,4.840630168007584,0,0
+regional_quadratic,36,2.730168323164646,4.879973657542629,0,0
