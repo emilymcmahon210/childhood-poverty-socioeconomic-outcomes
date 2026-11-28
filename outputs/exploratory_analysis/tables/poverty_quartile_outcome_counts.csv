@@ -1,0 +1,5 @@
+poverty_quartile,bachelor_degree,median_income,ln_median_income,violent_crime,overdose_deaths
+Q1 - Lowest,787,787,787,754,484
+Q2 - Lower Middle,795,795,795,752,453
+Q3 - Upper Middle,776,776,776,734,484
+Q4 - Highest,774,774,774,704,368

@@ -1,0 +1,12 @@
+variable,total_observations,available_observations,missing_observations,missing_pct
+overdose_deaths,3133,1789,1344,42.898180657516754
+hs_graduation,3133,2476,657,20.97031599106288
+violent_crime,3133,2944,189,6.032556654963294
+median_income,3133,3132,1,0.031918289179699966
+ln_median_income,3133,3132,1,0.031918289179699966
+child_poverty,3133,3132,1,0.031918289179699966
+single_parent,3133,3132,1,0.031918289179699966
+bachelor_degree,3133,3133,0,0.0
+hs_completion,3133,3133,0,0.0
+pct_hispanic,3133,3133,0,0.0
+pct_black,3133,3133,0,0.0

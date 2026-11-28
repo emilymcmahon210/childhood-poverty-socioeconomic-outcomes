@@ -1,0 +1,5 @@
+poverty_quartile,counties,minimum_poverty,maximum_poverty,mean_poverty,median_poverty
+Q1 - Lowest,787,2.6,12.6,9.549047013977129,9.9
+Q2 - Lower Middle,795,12.7,17.599999999999998,15.159874213836478,15.2
+Q3 - Upper Middle,776,17.7,23.4,20.40708762886598,20.3
+Q4 - Highest,774,23.5,59.7,29.981912144702843,28.6
