@@ -1,0 +1,5 @@
+dependent_variable,total_observations,complete_observations,excluded_observations,retention_pct
+bachelor_degree,3133,3132,1,99.9680817108203
+ln_median_income,3133,3132,1,99.9680817108203
+violent_crime,3133,2944,189,93.9674433450367
+overdose_deaths,3133,1789,1344,57.10181934248324

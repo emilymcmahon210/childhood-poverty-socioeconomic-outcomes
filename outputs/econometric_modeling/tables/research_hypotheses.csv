@@ -1,0 +1,5 @@
+hypothesis,dependent_variable,outcome_label,expected_sign
+H1,bachelor_degree,Bachelor's Degree Attainment,Negative
+H2,ln_median_income,Log Median Household Income,Negative
+H3,violent_crime,Violent Crime Rate,Positive
+H4,overdose_deaths,Drug Overdose Mortality Rate,Positive

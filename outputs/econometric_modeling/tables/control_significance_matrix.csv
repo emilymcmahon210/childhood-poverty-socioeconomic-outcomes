@@ -1,0 +1,5 @@
+variable,bachelor_degree,ln_median_income,violent_crime,overdose_deaths
+hs_completion,True,True,True,True
+single_parent,False,True,True,True
+pct_black,True,True,True,True
+pct_hispanic,True,True,True,True

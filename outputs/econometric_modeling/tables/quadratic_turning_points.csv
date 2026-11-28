@@ -1,0 +1,5 @@
+dependent_variable,turning_point,turning_point_type,observed_minimum,observed_maximum,poverty_5th_percentile,poverty_95th_percentile,within_observed_range,within_central_90pct,nearby_observations,turning_point_std_error,turning_point_ci_lower,turning_point_ci_upper
+bachelor_degree,34.652095637944576,Minimum,2.6,59.7,7.5,33.7,True,False,121,1.1043478315916926,32.48677500231605,36.8174162735731
+ln_median_income,53.65374158910498,Minimum,2.6,59.7,7.5,33.7,True,False,6,3.042937530332421,47.68738276730092,59.620100410909046
+violent_crime,24.414352335075392,Maximum,2.6,59.7,7.414999999999999,33.1,True,True,442,1.5780294438428177,21.320196337446646,27.50850833270414
+overdose_deaths,28.316063840938085,Maximum,2.6,47.5,7.000000000000001,31.2,True,True,146,6.316557490608137,15.927424176385387,40.704703505490784

@@ -1,0 +1,5 @@
+dependent_variable,f_statistic,p_value,df_numerator,df_denominator,reject_null_5pct
+bachelor_degree,139.86226451801235,4.171639137424543e-110,4.0,3126.0,True
+ln_median_income,128.9387735955232,4.854384310795418e-102,4.0,3126.0,True
+violent_crime,94.31723145977547,1.4182836350038115e-75,4.0,2938.0,True
+overdose_deaths,34.90890778692579,4.218283691164475e-28,4.0,1783.0,True

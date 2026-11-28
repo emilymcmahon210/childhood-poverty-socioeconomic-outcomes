@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        bachelor_degree   R-squared:                       0.519
+Model:                            OLS   Adj. R-squared:                  0.518
+Method:                 Least Squares   F-statistic:                     336.7
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):               0.00
+Time:                        17:17:38   Log-Likelihood:                -10520.
+No. Observations:                3132   AIC:                         2.105e+04
+Df Residuals:                    3125   BIC:                         2.110e+04
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+=======================================================================================
+                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------
+Intercept             -57.1191      4.482    -12.745      0.000     -65.906     -48.332
+poverty_centered       -0.5931      0.033    -18.195      0.000      -0.657      -0.529
+poverty_centered_sq     0.0186      0.002     12.285      0.000       0.016       0.022
+hs_completion           0.8556      0.050     17.218      0.000       0.758       0.953
+single_parent           0.0437      0.021      2.086      0.037       0.003       0.085
+pct_black               0.1582      0.013     12.178      0.000       0.133       0.184
+pct_hispanic            0.1905      0.012     16.314      0.000       0.168       0.213
+==============================================================================
+Omnibus:                      511.122   Durbin-Watson:                   1.658
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1160.982
+Skew:                           0.935   Prob(JB):                    7.87e-253
+Kurtosis:                       5.323   Cond. No.                     3.23e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 3.23e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

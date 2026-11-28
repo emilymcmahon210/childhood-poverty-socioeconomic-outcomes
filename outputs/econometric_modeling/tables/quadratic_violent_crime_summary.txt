@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          violent_crime   R-squared:                       0.299
+Model:                            OLS   Adj. R-squared:                  0.298
+Method:                 Least Squares   F-statistic:                     101.5
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):          2.26e-116
+Time:                        17:17:38   Log-Likelihood:                -19143.
+No. Observations:                2944   AIC:                         3.830e+04
+Df Residuals:                    2937   BIC:                         3.834e+04
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+=======================================================================================
+                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------
+Intercept            -245.8023    134.492     -1.828      0.068    -509.510      17.905
+poverty_centered        3.4940      0.824      4.239      0.000       1.878       5.110
+poverty_centered_sq    -0.3064      0.046     -6.670      0.000      -0.396      -0.216
+hs_completion           4.0390      1.483      2.724      0.006       1.132       6.946
+single_parent           3.6749      0.598      6.148      0.000       2.503       4.847
+pct_black               5.3788      0.426     12.634      0.000       4.544       6.214
+pct_hispanic            2.8120      0.307      9.165      0.000       2.210       3.414
+==============================================================================
+Omnibus:                      922.269   Durbin-Watson:                   1.659
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             4512.201
+Skew:                           1.419   Prob(JB):                         0.00
+Kurtosis:                       8.360   Cond. No.                     3.09e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 3.09e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

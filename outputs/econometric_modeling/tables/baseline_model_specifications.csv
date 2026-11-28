@@ -1,0 +1,9 @@
+dependent_variable,specification,formula,explanatory_variables
+bachelor_degree,unadjusted,bachelor_degree ~ child_poverty,1
+bachelor_degree,adjusted,bachelor_degree ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic,5
+ln_median_income,unadjusted,ln_median_income ~ child_poverty,1
+ln_median_income,adjusted,ln_median_income ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic,5
+violent_crime,unadjusted,violent_crime ~ child_poverty,1
+violent_crime,adjusted,violent_crime ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic,5
+overdose_deaths,unadjusted,overdose_deaths ~ child_poverty,1
+overdose_deaths,adjusted,overdose_deaths ~ child_poverty + hs_completion + single_parent + pct_black + pct_hispanic,5

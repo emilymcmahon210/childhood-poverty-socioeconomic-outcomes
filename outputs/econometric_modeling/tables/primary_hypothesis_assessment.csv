@@ -1,0 +1,5 @@
+dependent_variable,coefficient,p_value,ci_lower,ci_upper,significant_5pct,direction_consistent,holm_p_value,holm_significant_5pct,hypothesis,assessment
+bachelor_degree,-0.4727948045029572,8.946887583541094e-40,-0.5420495407594872,-0.40354006824642724,True,True,2.6840662750623283e-39,True,H1,Supported after Holm correction
+ln_median_income,-0.023852550455209523,3.208879047748916e-175,-0.025405249030593043,-0.022299851879826003,True,True,1.2835516190995665e-174,True,H2,Supported after Holm correction
+violent_crime,1.6868140576651707,0.03761215710795503,0.09668919894412831,3.276938916386213,True,True,0.07522431421591005,False,H3,Supported before correction only
+overdose_deaths,0.15472625875605997,0.07989710715053487,-0.01845578994629593,0.32790830745841587,False,True,0.07989710715053487,False,H4,Insufficient statistical evidence

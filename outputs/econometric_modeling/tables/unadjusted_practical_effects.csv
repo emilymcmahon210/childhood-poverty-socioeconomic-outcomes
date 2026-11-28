@@ -1,0 +1,9 @@
+dependent_variable,poverty_increase_pp,estimated_difference,interpretation_unit
+bachelor_degree,1,-0.6717954396868859,Percentage points
+bachelor_degree,10,-6.717954396868859,Percentage points
+ln_median_income,1,-2.348913314819381,Percent difference in household income
+ln_median_income,10,-21.155608480631212,Percent difference in household income
+violent_crime,1,7.434789371915157,"Events per 100,000 population"
+violent_crime,10,74.34789371915157,"Events per 100,000 population"
+overdose_deaths,1,0.42634777050550743,"Events per 100,000 population"
+overdose_deaths,10,4.263477705055074,"Events per 100,000 population"

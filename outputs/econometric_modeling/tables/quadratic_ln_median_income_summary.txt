@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:       ln_median_income   R-squared:                       0.759
+Model:                            OLS   Adj. R-squared:                  0.759
+Method:                 Least Squares   F-statistic:                     1234.
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):               0.00
+Time:                        17:17:38   Log-Likelihood:                 2311.6
+No. Observations:                3132   AIC:                            -4609.
+Df Residuals:                    3125   BIC:                            -4567.
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+=======================================================================================
+                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------
+Intercept              10.4487      0.059    178.597      0.000      10.334      10.563
+poverty_centered       -0.0263      0.001    -47.310      0.000      -0.027      -0.025
+poverty_centered_sq     0.0004   3.29e-05     11.434      0.000       0.000       0.000
+hs_completion           0.0048      0.001      7.299      0.000       0.004       0.006
+single_parent          -0.0012      0.000     -2.858      0.004      -0.002      -0.000
+pct_black               0.0032      0.000     13.754      0.000       0.003       0.004
+pct_hispanic            0.0034      0.000     15.725      0.000       0.003       0.004
+==============================================================================
+Omnibus:                      267.215   Durbin-Watson:                   1.584
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              682.374
+Skew:                           0.491   Prob(JB):                    6.67e-149
+Kurtosis:                       5.065   Cond. No.                     3.23e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 3.23e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
