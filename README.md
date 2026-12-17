@@ -2,7 +2,8 @@
 # From Adversity to Adulthood
 ### Childhood Poverty and Socioeconomic Outcomes: A County-Level Econometric Analysis
 
-An empirical investigation of the relationship between childhood poverty and educational attainment, household income, violent crime, and drug overdose mortality across 3,133 U.S. counties and county equivalents.
+
+An investigation into the relationship between childhood poverty, educational attainment, household income, violent crime, and drug overdose mortality across 3,133 U.S. counties and county equivalents.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
@@ -27,9 +28,9 @@ This research examines four dimensions of socioeconomic well-being:
 
 The study uses county-level childhood poverty as a proxy for broader economic disadvantage and evaluates its statistical relationship with these outcomes through multivariate econometric modeling, nonlinear analysis, and geographic robustness testing.
 
-Originally developed as graduate econometrics research, the project was subsequently expanded from a 100-county sample into a comprehensive Python-based analysis covering 3,133 counties and county equivalents across 49 states and the District of Columbia.
+This was originally completed this research in December 2025 as part of a graduate econometrics course, analyzing a sample of 100 U.S. counties using Excel and EViews. In November 2026, I independently revisited the project, rebuilding the analysis in Python, expanding geographic coverage, and incorporating more advanced statistical methods to challenge and further explore my original findings.
 
-The cross-sectional research design evaluates community-level associations rather than tracking individual outcomes from childhood into adulthood.
+The expanded research uses a cross-sectional, county-level dataset. It examines relationships between community characteristics rather than tracking individuals from childhood into adulthood.
 
 ### Project Scope
 
@@ -69,27 +70,38 @@ Counties in the highest childhood poverty quartile exhibit substantial socioecon
 
 ![Socioeconomic Outcomes by Poverty Quartile](outputs/exploratory_analysis/figures/15_poverty_quartile_outcomes.png)
 
-*Unadjusted socioeconomic outcome comparisons across childhood poverty quartiles. Outcome-specific data availability varies.*
+The differences between the highest and lowest poverty quartiles were particularly noticeable in educational attainment, household income, and violent crime.
+
+However, these comparisons are unadjusted and do not account for other socioeconomic or demographic characteristics that may differ between counties. Outcome-specific data availability also varies.
 
 ### Multivariate Correlation Analysis
 
-Pearson and Spearman correlation analyses were conducted to evaluate relationships between socioeconomic outcomes and explanatory variables, identify potential multicollinearity, and inform subsequent model specifications.
+Pearson and Spearman correlation analyses to examine relationships between variables, identify potential multicollinearity concerns, and inform the development of my regression models.
 
 ![Pearson Correlation Matrix](outputs/exploratory_analysis/figures/10_pearson_correlation_matrix.png)
 
 ### Nonparametric Relationship Analysis
 
-Locally Weighted Scatterplot Smoothing (LOWESS) was applied to investigate potential nonlinear relationships without imposing a predetermined functional form.
-
-The exploratory results informed the development of quadratic regression specifications and subsequent marginal association analysis.
+Locally Weighted Scatterplot Smoothing (LOWESS) was applied to investigate whether the relationship between childhood poverty and each socioeconomic outcome remained consistent across different poverty levels.  
 
 ![LOWESS Relationship Analysis](outputs/exploratory_analysis/figures/14_lowess_relationships.png)
+
+Several patterns emerged from the exploratory analysis:
+
+- Educational attainment declines sharply at lower poverty levels before gradually flattening.
+- Log household income exhibits a negative relationship that becomes less steep as poverty increases.
+- Violent crime initially increases before appearing to plateau at higher poverty levels.
+- Drug overdose mortality exhibits a generally positive but more variable relationship.
+
+These patterns suggested that a traditional linear regression might not fully capture the relationships, particularly for educational attainment, household income, and violent crime.
+
+This informed my decision to introduce quadratic terms into the regression models.
 
 ## Econometric Modeling
 
 ### Linear and Nonlinear Regression
 
-Five econometric specifications were evaluated for each of the four socioeconomic outcomes:
+I evaluated five regression specifications for each of the four socioeconomic outcomes, resulting in 20 core econometric models:
 
 1. Unadjusted linear regression.
 2. Adjusted multivariate regression.
@@ -97,25 +109,36 @@ Five econometric specifications were evaluated for each of the four socioeconomi
 4. Regional linear fixed-effects regression.
 5. Regional quadratic fixed-effects regression.
 
-Quadratic specifications were developed to evaluate whether estimated socioeconomic relationships vary across the childhood poverty distribution.
+I began with simpler models and progressively introduced socioeconomic and demographic controls, nonlinear terms, and geographic fixed effects.
+
+This allowed me to examine how the estimated relationships changed as additional factors were taken into consideration.
 
 ![Linear and Quadratic Fitted Outcomes](outputs/econometric_modeling/figures/04_linear_quadratic_fitted_outcomes.png)
 
-*Comparison of fitted linear and quadratic relationships, illustrating the importance of functional form in econometric modeling.*
+*Comparison of fitted linear and quadratic relationships across childhood poverty levels.*
 
 ### Marginal Association Analysis
 
-Marginal association analysis evaluates how the estimated relationship between childhood poverty and socioeconomic outcomes changes across observed poverty levels.
+Introducing a quadratic term allows the estimated relationship between childhood poverty and an outcome to change depending on the level of poverty.
 
-Rather than assuming a constant relationship, nonlinear specifications allow the estimated marginal association to vary with childhood poverty.
+Rather than interpreting a single regression coefficient as a constant relationship, I calculated marginal associations across observed childhood poverty levels.
 
 ![Marginal Associations Across Childhood Poverty Levels](outputs/econometric_modeling/figures/03_marginal_associations.png)
 
-*Marginal associations provide a more nuanced interpretation of nonlinear regression results than individual coefficient estimates alone.*
+This provided a better understanding of not only the direction of each relationship, but also how its magnitude changes across the poverty distribution.
 
 ### Model Performance and Selection
 
-Competing specifications were evaluated using explanatory performance, information criteria, statistical significance, model diagnostics, and robustness across alternative specifications.
+I compared the regression models using several measures:
+
+- R² and adjusted R².
+- Root Mean Squared Error (RMSE).
+- Akaike Information Criterion (AIC).
+- Bayesian Information Criterion (BIC).
+- Statistical significance and confidence intervals.
+- Diagnostic results and robustness across alternative specifications.
+
+Rather than selecting models solely based on R², I also considered whether each specification was statistically appropriate and whether the findings remained consistent under alternative modeling assumptions.
 
 ![Comprehensive Model Performance Comparison](outputs/econometric_modeling/figures/05_comprehensive_model_performance.png)
 
@@ -136,25 +159,28 @@ Reported R² values represent in-sample explanatory performance rather than out-
 
 ### Statistical Influence Analysis
 
-Cook's distance, leverage, and residual-based diagnostics were evaluated to identify potentially influential observations.
+Cook's distance, leverage, and residual-based diagnostics were evaluated to identify counties that may have had a disproportionate influence on the regression results. 
 
-Sensitivity analyses examined whether estimated relationships were disproportionately driven by influential counties or extreme childhood poverty observations.
+Rather than automatically removing unusual observations, I conducted sensitivity analyses to determine whether the estimated relationships changed substantially when influential counties or extreme poverty observations were excluded.
 
 ![Cook's Distance and Influence Diagnostics](outputs/diagnostic_and_robustness/figures/05_cooks_distance_diagnostics.png)
 
-*Influence diagnostics were used to evaluate model sensitivity rather than automatically exclude unusual observations.*
 
 ### Geographic Robustness and Statistical Inference
 
-Alternative geographic specifications were evaluated using state fixed effects and state-clustered standard errors.
+Counties within the same state may share economic conditions, policies, institutions, and other characteristics that influence socioeconomic outcomes.
 
-These analyses assess the sensitivity of estimated relationships to geographic heterogeneity and potential within-state error dependence.
+To account for these differences, I evaluated alternative geographic specifications using state fixed effects and state-clustered standard errors.
+
+State fixed effects allow the analysis to account for shared state-level characteristics, while clustered standard errors account for potential correlation between regression errors within the same state.
 
 ![Geographic Robustness and Coefficient Comparison](outputs/diagnostic_and_robustness/figures/final_geographic_coefficient_comparison.png)
 
-Educational attainment, household income, and violent crime retain statistically significant conditional associations near the mean childhood poverty rate under state-clustered inference.
+The results showed that:
 
-Drug overdose mortality does not demonstrate a consistently significant conditional association across preferred robustness specifications.
+- Educational attainment and household income maintained statistically significant negative associations with childhood poverty across the geographic specifications.
+- Violent crime remained positively and significantly associated with childhood poverty near the mean poverty rate, although the estimated magnitude decreased after introducing state fixed effects.
+- Drug overdose mortality did not demonstrate a statistically significant relationship across the displayed geographic specifications.
 
 For quadratic models, the displayed centered linear coefficient represents the marginal association at the centering value rather than a constant association across all poverty levels.
 
@@ -171,64 +197,6 @@ For quadratic models, the displayed centered linear coefficient represents the m
 | Geographic dependence | State-clustered inference evaluated |
 | Model reconstruction | 20 core models and 136 coefficient estimates validated |
 
-## Research Objectives
-
-- Evaluate the relationship between childhood poverty and four socioeconomic outcomes.
-- Assess the sensitivity of estimated relationships to socioeconomic and demographic controls.
-- Identify nonlinear relationships and geographic differences.
-- Evaluate model reliability through statistical diagnostics and alternative specifications.
-- Communicate findings within the limitations of observational data.
-
-## Analytical Methodology
-
-### Phase 1 — Data Acquisition and Preparation
-
-- Programmatic data acquisition through the U.S. Census Bureau API.
-- Integration of independent datasets using standardized five-digit county FIPS identifiers.
-- Geographic reconciliation and one-to-one merge validation.
-- Data cleaning, numeric conversion, and measurement standardization.
-- Missing data assessment and unusual observation validation.
-- Logarithmic transformation of median household income.
-- Development of a structured analytical dataset and data dictionary.
-
-### Phase 2 — Exploratory Data Analysis
-
-- Descriptive statistics and distribution analysis.
-- Missing data and sample selection assessment.
-- Pearson and Spearman correlation analysis.
-- Welch's t-tests and standardized mean differences.
-- Multiple-testing adjustments.
-- LOWESS smoothing and bivariate relationship analysis.
-- Poverty quartile comparisons.
-- Geographic and regional analysis.
-
-### Phase 3 — Econometric Modeling
-
-- Ordinary Least Squares regression.
-- Multivariate regression with socioeconomic and demographic controls.
-- Centered quadratic regression specifications.
-- Geographic fixed effects.
-- HC3 heteroskedasticity-robust standard errors.
-- Confidence intervals and hypothesis testing.
-- Holm-Bonferroni multiple-testing correction.
-- Marginal association analysis.
-- Joint significance testing.
-- R², adjusted R², RMSE, AIC, and BIC comparisons.
-
-### Phase 4 — Diagnostics and Robustness
-
-- Variance inflation factors and condition numbers.
-- Jarque-Bera residual normality testing.
-- Breusch-Pagan and White heteroskedasticity tests.
-- Ramsey RESET specification testing.
-- Residual and fitted-value diagnostics.
-- Cook's distance and influence analysis.
-- Extreme-observation sensitivity analysis.
-- Common-sample robustness comparisons.
-- Alternative educational control specifications.
-- State fixed effects.
-- State-clustered standard errors.
-- Independent model reconstruction and coefficient validation.
 
 ## Data Sources
 
@@ -239,21 +207,8 @@ For quadratic models, the displayed centered linear coefficient represents the m
 | [American Community Survey — S1501](https://data.census.gov/table/ACSST5Y2022.S1501) | Bachelor's degree attainment |
 | [Census Data API](https://api.census.gov/data/2022/acs/acs5/subject.html) | Programmatic data acquisition |
 
-The analytical dataset integrates the 2022 County Health Rankings release with 2018–2022 American Community Survey estimates.
+The analytical dataset integrates the 2022 County Health Rankings release with 2018–2022 American Community Survey estimates. Underlying measurement periods vary across indicators.
 
-Underlying measurement periods vary across indicators.
-
-### Data Integration
-
-| Data Processing Stage | Observations |
-|---|---:|
-| Eligible County Health Rankings records | 3,142 |
-| ACS county-level records | 3,222 |
-| Successfully integrated records | 3,133 |
-| County Health Rankings record retention | 99.71% |
-| Geographic coverage | 49 states + Washington, D.C. |
-
-Geographic boundary changes and differences in county-equivalent definitions account for unmatched observations.
 
 ### Analytical Variables
 
@@ -271,6 +226,37 @@ Geographic boundary changes and differences in county-equivalent definitions acc
 | High school graduation | High school graduation rate | Alternative control |
 
 Complete variable definitions, measurement units, and source information are available in the [data dictionary](data/processed/data_dictionary.csv).
+
+
+
+## Research Limitations
+
+Although several relationships remained consistent throughout the analysis, there are important limitations to what can be concluded from this research.
+
+- **Cross-sectional design:** The data does not track individuals over time. Contemporary childhood poverty is not a direct measure of the childhood experiences of today's adults, and the analysis cannot establish causality or temporal ordering.
+
+- **County-level analysis:** Relationships observed across counties cannot automatically be generalized to individual outcomes.
+
+- **Missing data:** Overdose mortality data is unavailable for approximately 42.9% of the integrated county observations. Differences in outcome-specific samples may introduce selection bias.
+
+- **Model assumptions:** Some functional form concerns remain, and unconstrained OLS models produce a small number of infeasible fitted values.
+
+- **Omitted variables and controls:** Unobserved factors may influence the estimated relationships. Some socioeconomic controls may also represent pathways through which poverty relates to socioeconomic outcomes.
+
+- **Geographic representation:** Geographic boundary changes limit complete national coverage, and counties receive equal analytical weight regardless of population size. Geographic dependence may also remain.
+
+### Future Research
+
+If I were to extend this research further, I would be particularly interested in exploring:
+
+- Historical childhood poverty exposure measures.
+- Longitudinal and panel-data modeling.
+- Population-weighted regression specifications.
+- Spatial econometric modeling.
+- More flexible nonlinear and generalized linear models.
+- Alternative approaches to missing data and sample selection.
+
+These approaches could address some of the limitations of the current research and provide a better understanding of how economic disadvantage relates to socioeconomic outcomes over time.
 
 ## Repository Structure
 
@@ -305,29 +291,22 @@ childhood-poverty-socioeconomic-outcomes/
 │       ├── figures/
 │       └── tables/
 │
+├── Reports/
+│   └── original_econometrics_paper_2025.pdf
+│
 └── README.md
 ```
 
 ## Analytical Notebooks
 
+The research is organized into four notebooks, each representing a different stage of the analytical process.
+
 | Notebook | Description |
 |---|---|
 | [01 — Data Acquisition and Preparation](notebooks/01_Data_Acquisition_and_Preparation.ipynb) | API integration, data cleaning, transformation, geographic reconciliation, and validation |
-| [02 — Exploratory Data Analysis](notebooks/02_Exploratory_Data_Analysis.ipynb) | Descriptive statistics, missingness, correlations, distributions, and geographic patterns |
+| [02 — Exploratory Data Analysis](notebooks/02_Exploratory_Data_Analysis.ipynb) | Descriptive statistics, missing data assessment, correlations, distributions, and socioeconomic patterns |
 | [03 — Econometric Modeling](notebooks/03_Econometric_Modeling.ipynb) | Regression modeling, nonlinear relationships, geographic fixed effects, and model comparison |
-| [04 — Diagnostics and Robustness](notebooks/04_Diagnostics_and_Robustness.ipynb) | Model validation, diagnostic testing, sensitivity analysis, and final research conclusions |
-
-## Analytical Deliverables
-
-The repository includes generated analytical figures, statistical tables, model coefficients, diagnostic results, and supporting documentation.
-
-| Research Phase | Figures | Other Analytical Deliverables |
-|---|---:|---:|
-| Data acquisition and preparation | — | 3 |
-| Exploratory data analysis | 16 | 26 |
-| Econometric modeling | 6 | 43 |
-| Diagnostics and robustness | 6 | 40 |
-| **Total** | **28** | **112** |
+| [04 — Diagnostics and Robustness](notebooks/04_Diagnostics_and_Robustness.ipynb) | Model validation, diagnostic testing, sensitivity analysis, and final research findings |
 
 ### Explore the Results
 
@@ -351,7 +330,7 @@ The repository includes generated analytical figures, statistical tables, model 
 | Development environment | Google Colab, Jupyter Notebook |
 | Version control | GitHub |
 
-## Reproduction Instructions
+## Reproducing the Analysis
 
 The analytical notebooks were developed and executed in Google Colab.
 
@@ -360,80 +339,42 @@ To reproduce the analysis:
 1. Download the repository and open the notebooks in Google Colab.
 2. Obtain a Census API key from the [U.S. Census Bureau](https://api.census.gov/data/key_signup.html).
 3. Store the API key in Colab Secrets under `CENSUS_API_KEY` and enable notebook access.
-4. Upload the required source datasets and intermediate analytical files into the Colab runtime as referenced by each notebook.
+4. Upload the required source datasets and intermediate analytical files as referenced in each notebook.
 5. Execute the notebooks sequentially, beginning with data acquisition and preparation.
-6. Export the generated figures, tables, and analytical deliverables.
+6. Export the generated figures and statistical results.
 
 The processed dataset and previously generated analytical outputs are included for independent review.
 
-The notebooks retain their original Colab-based execution workflow. Automated execution from a cloned repository has not been validated.
+The notebooks retain their original Colab-based execution workflow. Automated execution directly from a cloned repository has not been validated.
 
-## Research Limitations
+## Original Research
 
-- The cross-sectional research design does not establish causality or temporal ordering.
-- Contemporary childhood poverty is not a direct measure of historical individual childhood exposure.
-- County-level associations cannot be directly generalized to individual outcomes.
-- Geographic boundary changes limit complete national coverage.
-- Overdose mortality data are unavailable for approximately 42.90% of integrated county observations.
-- Outcome-specific samples may introduce selection bias.
-- Socioeconomic controls may represent mechanisms through which poverty is associated with subsequent outcomes.
-- Functional form testing identifies remaining specification concerns.
-- Unconstrained OLS models produce a small number of infeasible fitted values.
-- Counties receive equal analytical weight regardless of population size.
-- Geographic dependence and omitted variable bias remain potential limitations.
+I've included my original graduate econometrics paper to document how this project evolved from a 100-county analysis in Excel and EViews into a more comprehensive Python-based research project.
 
-## Future Research
-
-Potential extensions of this analysis include:
-
-- Longitudinal and panel-data econometric modeling.
-- Historical childhood poverty exposure measures.
-- Population-weighted regression specifications.
-- Spatial econometric modeling.
-- Flexible nonlinear and generalized linear models.
-- Alternative missing data sensitivity methods.
-- Additional socioeconomic and institutional explanatory variables.
-
-## Conclusion
-
-The findings identify persistent county-level associations between childhood poverty, educational attainment, household income, and violent crime. The strength and functional form of these relationships vary across socioeconomic outcomes and model specifications.
-
-Educational attainment and household income demonstrate the most consistent conditional relationships, while overdose mortality remains inconclusive following robustness testing.
-
-This project demonstrates an integrated analytical approach encompassing data acquisition, data engineering, exploratory analysis, econometric modeling, statistical validation, and research communication.
-
-
-## Research Evolution
-
-This project originated as a graduate econometrics research paper completed in December 2025. The original study examined a sample of 100 U.S. counties using Excel and EViews.
-
-In November 2026, I independently revisited the research, rebuilding the analytical framework in Python, expanding geographic coverage, and incorporating more advanced econometric methods, statistical diagnostics, and robustness testing.
-
-The original paper is included to document the evolution of the research and my development as an analyst.
+Revisiting this research gave me the opportunity to apply the technical and statistical skills I developed throughout my graduate education, challenge my original methodology, and explore questions that I was previously limited in my ability to answer.
 
 [View Original Econometrics Research Paper — December 2025 (PDF)](Reports/original_econometrics_paper_2025.pdf)
 
 *The original paper reflects the initial research methodology and findings. The expanded 2026 analysis represents the current research findings.*
 
-
+---
 
 ## A Note from the Author
 
 Thank you for making it this far and for taking an interest in my work.
 
-I have always been interested in understanding the underlying factors that shape people's opportunities, decisions, and socioeconomic circumstances. What particularly drew me to this research was the question of how circumstances beyond an individual's control during childhood may influence their opportunities in adulthood.
+I've always been interested in understanding the underlying factors that shape people's opportunities, decisions, and socioeconomic circumstances. What particularly drew me to this research was the question of how circumstances outside of someone's control during childhood may shape the opportunities available to them later in life.
 
 My grandfather always used to tell me, *"You beat the statistics."* Well, I wanted to know what those statistics actually looked like.
 
-What began as a graduate econometrics research paper evolved into an independent project driven by my desire to explore this question more comprehensively, challenge my original findings, and strengthen my analytical capabilities.
+What started as a graduate econometrics paper became a project I genuinely wanted to continue exploring. I wanted to see what I could uncover with more data, better technical skills, and a willingness to question my own findings.
 
-Beyond the technical application of econometrics and data analytics, this project reflects my interest in using data to better understand complex societal challenges, question assumptions, and uncover relationships that may otherwise go unnoticed.
+This project gave me the opportunity to combine my interest in socioeconomic research with my passion for data analytics and complex problem-solving. It's also a reflection of how much I've grown as an analyst since I first began this research.
 
+**Emily McMahon**
 
-**Emily McMahon, MBA**
-
-- M.S. in Business Analytics Candidate — University of Tampa
-- Master of Business Administration — University of Florida
+- M.S. in Business Analytics 26' — University of Tampa
+- Master of Business Administration 25' — University of Florida
 - United States Air Force Veteran
 
 [LinkedIn](https://www.linkedin.com/in/emily-mcmahon1/) | [GitHub](https://github.com/emilymcmahon210)
