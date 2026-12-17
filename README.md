@@ -15,9 +15,9 @@ An investigation into the relationship between childhood poverty, educational at
 
 ## Project Overview
 
-To what extent is childhood economic disadvantage associated with socioeconomic outcomes in adulthood?
+How does childhood economic disadvantage relate to broader socioeconomic outcomes?
 
-Childhood poverty can limit access to educational opportunities, economic resources, and environments that support long-term socioeconomic mobility. These disadvantages may extend beyond childhood, shaping educational attainment, economic prosperity, and broader social outcomes.
+Childhood poverty can limit access to educational opportunities, economic resources, and environments that support long-term socioeconomic mobility. These disadvantages may extend beyond childhood, shaping educational attainment, economic prosperity, and broader social outcomes. This research explores that question at the county level, examining the relationship between childhood poverty and educational attainment, household income, violent crime, and drug overdose mortality across U.S. communities.
 
 This research examines four dimensions of socioeconomic well-being:
 
@@ -28,7 +28,7 @@ This research examines four dimensions of socioeconomic well-being:
 
 The study uses county-level childhood poverty as a proxy for broader economic disadvantage and evaluates its statistical relationship with these outcomes through multivariate econometric modeling, nonlinear analysis, and geographic robustness testing.
 
-This was originally completed this research in December 2025 as part of a graduate econometrics course, analyzing a sample of 100 U.S. counties using Excel and EViews. In November 2026, I independently revisited the project, rebuilding the analysis in Python, expanding geographic coverage, and incorporating more advanced statistical methods to challenge and further explore my original findings.
+I originally completed this research in December 2025 as part of a graduate econometrics course, analyzing a sample of 100 U.S. counties using Excel and EViews. In November 2026, I independently revisited the project, rebuilding the analysis in Python, expanding geographic coverage, and incorporating more advanced statistical methods to challenge and further explore my original findings.
 
 The expanded research uses a cross-sectional, county-level dataset. It examines relationships between community characteristics rather than tracking individuals from childhood into adulthood.
 
@@ -54,6 +54,32 @@ The expanded research uses a cross-sectional, county-level dataset. It examines 
 - **Drug overdose mortality:** Estimated relationships are sensitive to model specification, sample composition, and geographic dependence. The evidence remains inconclusive following robustness testing.
 
 These findings represent county-level statistical associations rather than causal effects.
+
+## Data Acquisition and Preparation
+
+I combined data from County Health Rankings & Roadmaps and the U.S. Census Bureau to build a county-level analytical dataset.
+
+Educational attainment data was retrieved programmatically through the Census API and merged with County Health Rankings data using standardized five-digit county FIPS identifiers.
+
+Data preparation included:
+
+- API-based data acquisition and integration.
+- Geographic reconciliation and one-to-one merge validation.
+- Data cleaning and measurement standardization.
+- Missing data assessment and validation of unusual observations.
+- Logarithmic transformation of median household income.
+- Development of a processed dataset and data dictionary.
+
+### Data Integration
+
+| Data Processing Stage | Observations |
+|---|---:|
+| Eligible County Health Rankings records | 3,142 |
+| ACS county-level records | 3,222 |
+| Successfully integrated records | 3,133 |
+| County Health Rankings record retention | 99.71% |
+
+Geographic boundary changes and differences in county-equivalent definitions account for unmatched observations.
 
 ## Exploratory Data Analysis
 
@@ -82,7 +108,7 @@ Pearson and Spearman correlation analyses to examine relationships between varia
 
 ### Nonparametric Relationship Analysis
 
-Locally Weighted Scatterplot Smoothing (LOWESS) was applied to investigate whether the relationship between childhood poverty and each socioeconomic outcome remained consistent across different poverty levels.  
+I used Locally Weighted Scatterplot Smoothing (LOWESS) to investigate whether the relationship between childhood poverty and each socioeconomic outcome remained consistent across different poverty levels, without assuming the relationship followed a straight line.
 
 ![LOWESS Relationship Analysis](outputs/exploratory_analysis/figures/14_lowess_relationships.png)
 
@@ -153,7 +179,7 @@ Rather than selecting models solely based on R², I also considered whether each
 
 All primary specifications incorporate socioeconomic and demographic controls, Census region fixed effects, and HC3 heteroskedasticity-robust standard errors.
 
-Reported R² values represent in-sample explanatory performance rather than out-of-sample predictive accuracy.
+Reported R² values represent the proportion of observed variation explained by the full regression model, rather than childhood poverty alone. These values measure in-sample explanatory performance, not out-of-sample predictive accuracy.
 
 ## Diagnostics and Robustness
 
@@ -196,6 +222,19 @@ For quadratic models, the displayed centered linear coefficient represents the m
 | Sample selection | Outcome-specific and common-sample comparisons |
 | Geographic dependence | State-clustered inference evaluated |
 | Model reconstruction | 20 core models and 136 coefficient estimates validated |
+
+Additional statistical procedures included:
+
+- Welch's t-tests and standardized mean differences.
+- Holm-Bonferroni multiple-testing correction.
+- Variance inflation factors and condition numbers.
+- Jarque-Bera residual normality testing.
+- Breusch-Pagan and White heteroskedasticity tests.
+- Ramsey RESET specification testing.
+- Joint significance testing.
+- Alternative educational control specifications.
+
+The full statistical results and sensitivity analyses are documented in the accompanying notebooks.
 
 
 ## Data Sources
@@ -373,8 +412,8 @@ This project gave me the opportunity to combine my interest in socioeconomic res
 
 **Emily McMahon**
 
-- M.S. in Business Analytics 26' — University of Tampa
-- Master of Business Administration 25' — University of Florida
+- M.S. in Business Analytics — University of Tampa 2026
+- Master of Business Administration — University of Florida 2025
 - United States Air Force Veteran
 
 [LinkedIn](https://www.linkedin.com/in/emily-mcmahon1/) | [GitHub](https://github.com/emilymcmahon210)
